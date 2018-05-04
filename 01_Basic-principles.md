@@ -1,0 +1,1 @@
+https://livebook.manning.com/#!/book/grokking-bitcoin/chapter-1/v-5/1
